@@ -1,6 +1,6 @@
 export const site = {
   name: 'Saul Lagos',
-  title: 'Saul Lagos — Desarrollador Frontend',
+  title: 'Saul Lagos — Desarrollador Web',
   description: 'Portafolio de Saul Lagos, egresado de Ingeniería de Sistemas y desarrollador frontend.',
   githubUsername: import.meta.env.PUBLIC_GITHUB_USERNAME,
   email: 'lagosmsaul@gmail.com',

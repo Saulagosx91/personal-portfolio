@@ -6,6 +6,7 @@ images:
   - "./image-4.png"
   - "./image-6.png"
   - "./image-5.png"
+  - "./image-11.png"
 tags: ["React", "TypeScript", "Express", "MySql", "Tailwindcss", "RBAC", "Sequelize"]
 status: "en desarrollo"
 year: 2026
